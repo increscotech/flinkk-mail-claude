@@ -15,11 +15,6 @@
     "mcp",
     "flinkk"
   ],
-  "network": {
-    "hosts": [
-      "mail.flinkk.io"
-    ]
-  },
   "documentationUrl": "https://mail.flinkk.io/docs/agents",
   "privacyPolicyUrl": "https://mail.flinkk.io/privacy",
   "termsOfServiceUrl": "https://mail.flinkk.io/terms",
