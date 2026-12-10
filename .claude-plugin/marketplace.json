@@ -1,0 +1,12 @@
+{
+  "name": "flinkk",
+  "owner": { "name": "Flinkk", "url": "https://mail.flinkk.io" },
+  "metadata": { "description": "Claude plugins for Flinkk Mail." },
+  "plugins": [
+    {
+      "name": "flinkk-mail",
+      "source": "./plugins/flinkk-mail",
+      "description": "Read, triage, draft and send email from your Flinkk Mail inboxes across every workspace."
+    }
+  ]
+}

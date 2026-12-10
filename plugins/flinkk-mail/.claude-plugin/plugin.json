@@ -1,0 +1,27 @@
+{
+  "name": "flinkk-mail",
+  "displayName": "Flinkk Mail",
+  "version": "1.1.0",
+  "description": "Read, triage, draft and send email from your Flinkk Mail inboxes across every workspace, with the permissions and human approval you set in Flinkk Mail.",
+  "author": {
+    "name": "Flinkk",
+    "url": "https://mail.flinkk.io"
+  },
+  "homepage": "https://mail.flinkk.io/docs/agents",
+  "repository": "https://github.com/increscotech/flinkk-mail-claude",
+  "keywords": [
+    "email",
+    "inbox",
+    "mcp",
+    "flinkk"
+  ],
+  "network": {
+    "hosts": [
+      "mail.flinkk.io"
+    ]
+  },
+  "documentationUrl": "https://mail.flinkk.io/docs/agents",
+  "privacyPolicyUrl": "https://mail.flinkk.io/privacy",
+  "termsOfServiceUrl": "https://mail.flinkk.io/terms",
+  "license": "MIT"
+}

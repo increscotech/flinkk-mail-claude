@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "flinkk-mail": {
+      "type": "http",
+      "url": "https://mail.flinkk.io/api/mcp"
+    }
+  }
+}
