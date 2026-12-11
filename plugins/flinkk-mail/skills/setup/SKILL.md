@@ -7,9 +7,8 @@ description: Connect Claude to Flinkk Mail, add or remove workspaces, or change 
 
 Flinkk Mail connects with a normal sign-in, no keys.
 
-1. **Connect.** In Claude Code run `/mcp`, pick `flinkk-mail` and choose to authenticate. In
-   claude.ai, Claude Desktop or Cowork, open Settings, Connectors, and connect Flinkk Mail. A browser
-   window opens on mail.flinkk.io.
+1. **Connect.** Open the connector settings in Claude, pick Flinkk Mail and choose to sign in.
+   A browser window opens on the Flinkk Mail sign-in page.
 2. **Sign in** with the email you use for Flinkk Mail.
 3. **Pick the workspaces** Claude may use. Claude gets the addresses you can already use in each.
 4. **Pick what it can do.** "Read, organize and write drafts" is the safe default: nothing is
@@ -18,7 +17,7 @@ Flinkk Mail connects with a normal sign-in, no keys.
 5. Call `list_inboxes` to confirm every workspace and address shows up.
 
 To add or remove a workspace, or switch between drafts and sending, connect again and choose
-differently. To cut off access, pause or delete the agent named after Claude and your email (for example "Claude (you@example.com)") on the
+differently. To cut off access, pause or delete the agent named after Claude and your email on the
 Agents page of that workspace.
 
 Errors:
