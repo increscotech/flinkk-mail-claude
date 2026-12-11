@@ -26,6 +26,3 @@ Errors:
 - `agent_paused`: someone paused the Claude agent on the Agents page. Resume it there.
 - `missing_scope` or no inboxes: you have no address in that workspace, or access was taken away.
   Ask a workspace owner for access, then connect again.
-
-Teams that prefer API keys can still create an agent key on the Agents page and add the server
-with a header: `claude mcp add --transport http flinkk-mail https://mail.flinkk.io/api/mcp --header "Authorization: Bearer ag_live_..."`.

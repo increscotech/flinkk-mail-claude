@@ -1,7 +1,7 @@
 {
   "name": "flinkk-mail",
   "displayName": "Flinkk Mail",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Read, triage, draft and send email from your Flinkk Mail inboxes across every workspace, with the permissions and human approval you set in Flinkk Mail.",
   "author": {
     "name": "Flinkk",
